@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthy College Dining Hall Choices | CampusFit AI</title>
+  <meta name="description" content="Actionable strategies, station-by-station nutritional hacks, and balanced meal blueprints for eating healthy at your college dining hall.">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --accent: #38bdf8;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      padding: 0 1rem;
+    }
+    .disclaimer-banner {
+      background-color: #fef08a;
+      color: #854d0e;
+      font-size: 0.85rem;
+      text-align: center;
+      padding: 0.75rem 1rem;
+      font-weight: 500;
+      border-radius: 4px;
+      margin: 1rem auto;
+      max-width: 900px;
+    }
+    header, main, footer {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 0;
+      border-bottom: 1px solid var(--border);
+      gap: 1rem;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      list-style: none;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--text);
+    }
+    .hero {
+      padding: 3rem 0 2rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: 2.25rem;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      color: #ffffff;
+    }
+    .lead {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+    }
+    .section-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.75rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.4rem;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    p { margin-bottom: 1rem; }
+    ul {
+      margin-left: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--text-muted);
+    }
+    li { margin-bottom: 0.5rem; }
+    strong { color: var(--text); }
+    .table-container {
+      overflow-x: auto;
+      margin: 1.5rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    th, td {
+      padding: 0.85rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    th {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--accent);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0 3rem;
+      margin-top: 3rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .footer-links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Mandatory Top Disclaimer -->
+  <div class="disclaimer-banner">
+    This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.
+  </div>
+
+  <header>
+    <nav>
+      <a href="index.html" class="brand">CampusFit AI</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dorm-workout.html">Dorm Workouts</a></li>
+        <li><a href="campus-gym.html">Campus Gym Plan</a></li>
+        <li><a href="budget-meals.html">Budget Meals</a></li>
+        <li><a href="dining-hall-guide.html" class="active">Dining Hall Guide</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="badge">Campus Nutrition Framework</span>
+      <h1>Healthy College Dining Hall Choices</h1>
+      <p class="lead">Navigating an all-you-can-eat university dining facility can easily derail your fitness goals. Use this station-by-station playbook to build balanced, protein-packed plates without feeling deprived.</p>
+    </section>
+
+    <div class="section-card">
+      <h2>The All-You-Can-Eat Dilemma</h2>
+      <p>For most college students, the campus dining hall represents both ultimate convenience and significant nutritional temptation. When unlimited pizza, soft-serve ice cream, and fried sides are available at a swipe of an ID card, decision fatigue sets in quickly. However, university dining halls are also one of the easiest places to hit your fitness goals if you approach the buffet with a structured layout strategy.</p>
+      <p>Rather than wandering through stations with an empty plate, follow the <strong>Two-Plate Framework</strong>: dedicate your first small plate strictly to high-volume micronutrients and raw greens, and reserve your primary plate for a measured balance of lean protein and slow-digesting carbohydrates.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>Station-by-Station Tactical Breakdown</h2>
+      
+      <h3>1. The Salad Bar: Your Nutritional Anchor</h3>
+      <p>Never treat the salad bar as an afterthought. It is your primary source of dietary fiber, micronutrients, and hidden protein. Start here before visiting hot stations:</p>
+      <ul>
+        <li><strong>Greens Foundation:</strong> Choose spinach, mixed spring greens, or romaine over nutrient-sparse iceberg lettuce.</li>
+        <li><strong>Clean Protein Additions:</strong> Top your base with hard-boiled eggs, chickpeas, black beans, edamame, or diced cottage cheese.</li>
+        <li><strong>Dressing Control:</strong> Commercial dressings are often loaded with seed oils and refined sugars. Opt for balsamic vinegar and a drizzle of olive oil, or keep creamy dressings strictly on the side.</li>
+      </ul>
+
+      <h3>2. The Hot Entrée Line: Deconstructing the Main Plate</h3>
+      <p>Hot lines frequently feature dishes drenched in sodium-dense sauces or breading. Look for whole-food alternatives:</p>
+      <ul>
+        <li><strong>Grilled Proteins:</strong> Seek out grilled chicken breasts, baked cod, roasted turkey breast, or stir-fried tofu. If meat is heavily sauced, use tongs to shake off excess liquid before plating.</li>
+        <li><strong>Smart Carbohydrates:</strong> Choose steamed brown rice, baked sweet potatoes, quinoa, or roasted red potatoes instead of french fries or butter-soaked pasta.</li>
+        <li><strong>Cooked Vegetables:</strong> Add a generous scoop of steamed broccoli, green beans, or roasted squash to increase meal volume and satiety.</li>
+      </ul>
+
+      <h3>3. The Deli Counter: The Custom Protein Hack</h3>
+      <p>When the main entrée line offers mystery casseroles or deep-fried tenders, head straight to the custom deli station. Here, you dictate exact ingredient portions:</p>
+      <ul>
+        <li>Request whole-wheat bread or a multi-grain wrap to maximize dietary fiber.</li>
+        <li>Double the sliced turkey breast, roast beef, or grilled chicken.</li>
+        <li>Load up on sliced cucumbers, spinach, tomatoes, and red onions for crunch without excess calories.</li>
+        <li>Swap high-calorie mayonnaise for yellow mustard, brown deli mustard, or hummus.</li>
+      </ul>
+    </div>
+
+    <div class="section-card">
+      <h2>Sample Dining Hall Meal Blueprints</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Goal / Style</th>
+              <th>Station Selection</th>
+              <th>Meal Composition</th>
+              <th>Nutritional Advantage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>High-Protein Lean Mass</strong></td>
+              <td>Grill + Deli + Sides</td>
+              <td>Double grilled chicken breast, 1 cup brown rice, steamed broccoli</td>
+              <td>~48g Protein / Clean carbs to fuel campus workouts</td>
+            </tr>
+            <tr>
+              <td><strong>Fat Loss & Satiety</strong></td>
+              <td>Salad Bar + Hot Line</td>
+              <td>Spinach bowl with 2 boiled eggs, balsamic, grilled turkey loin</td>
+              <td>High fiber and protein with minimal calorie density</td>
+            </tr>
+            <tr>
+              <td><strong>Plant-Based Balance</strong></td>
+              <td>Salad Bar + Vegan Station</td>
+              <td>Tofu stir-fry, edamame, quinoa, and mixed greens</td>
+              <td>Complete amino acid profile without relying on processed meat substitutes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <h2>Beverage and Dessert Guardrails</h2>
+      <p>Liquid sugar is the single fastest way students consume surplus calories without noticing. Self-serve soda fountains typically supply between 150 and 300 calories per refill. Keep these three rules in place:</p>
+      <ul>
+        <li><strong>Default to Water First:</strong> Drink a 16-ounce glass of ice water before beginning your meal to ensure thirst is not masquerading as hunger.</li>
+        <li><strong>Zero-Calorie Swaps:</strong> Rely on unsweetened iced tea, black coffee, or seltzer with a lemon wedge.</li>
+        <li><strong>The 80/20 Dessert Standard:</strong> Save desserts for 1 or 2 evenings a week rather than grabbing cookies out of routine every single day after lunch.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="dorm-workout.html">Dorm Workouts</a>
+      <a href="campus-gym.html">Campus Gym Plan</a>
+      <a href="budget-meals.html">Budget Meals</a>
+      <a href="dining-hall-guide.html">Dining Hall Guide</a>
+    </div>
+    <!-- Mandatory Bottom Disclaimer -->
+    <p>This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.</p>
