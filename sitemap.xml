@@ -2,14 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://masondd05-byte.github.io/Campus-Fitness-AI/index.html</loc>
+    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://masondd05-byte.github.io/Campus-Fitness-AI/dorm-workout.html</loc>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://masondd05-byte.github.io/Campus-Fitness-AI/campus-gym.html</loc>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://masondd05-byte.github.io/Campus-Fitness-AI/budget-meals.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://masondd05-byte.github.io/Campus-Fitness-AI/dining-hall-guide.html</loc>
+    <priority>0.8</priority>
   </url>
 </urlset>
